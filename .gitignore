@@ -1,0 +1,11 @@
+# Librerías instaladas por Composer
+vendor/
+
+# Archivos de configuración sensibles
+config.php
+*.env
+
+# Archivos temporales del sistema
+*.log
+*.zip
+.DS_Store
